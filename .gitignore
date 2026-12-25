@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+bin/
+obj/
+
+# Logs & Temporary Files
+*.log
+npm-debug.log*
+yarn-error.log*
+tmp/
+temp/
+
+# macOS & Windows System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
